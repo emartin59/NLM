@@ -1,0 +1,26 @@
+name: Try a new route
+description: A different method toward the same goal. The goal is the invariant; the method is open.
+title: "[route] "
+labels: ["new-route"]
+body:
+  - type: textarea
+    id: route
+    attributes:
+      label: The route
+      description: Single agent, generations, community, hybrid — what form of learner, and why might it get to continually improving general intelligence / true continual learning?
+    validations:
+      required: true
+  - type: textarea
+    id: smallest-test
+    attributes:
+      label: The smallest test that could show it
+      description: What is the cheapest experiment whose failure would genuinely count against the idea?
+    validations:
+      required: true
+  - type: textarea
+    id: rules
+    attributes:
+      label: How does it respect the rules of the game?
+      description: Zero reward signaling, no smuggled answers, supplied-vs-emerged accounting. If it breaks one, say so plainly and argue why.
+    validations:
+      required: true

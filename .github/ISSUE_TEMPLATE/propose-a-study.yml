@@ -1,0 +1,33 @@
+name: Propose a study
+description: A new study, registered the NLM way — claim and gates before any run.
+title: "[study] "
+labels: ["study-proposal"]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: The claim
+      description: One sentence. What would be true if this works?
+    validations:
+      required: true
+  - type: textarea
+    id: gates
+    attributes:
+      label: Causal gates you'd register before running
+      description: Premise battery, lesion/scramble controls, and the frozen verdict thresholds. What result would make you file it as a null?
+    validations:
+      required: true
+  - type: textarea
+    id: founder-null
+    attributes:
+      label: The founder-null you'd have to beat
+      description: What does the unevolved / drift baseline post, and what floor must the effect clear?
+    validations:
+      required: true
+  - type: textarea
+    id: supplied
+    attributes:
+      label: Supplied vs. emerged accounting
+      description: What machinery are you handing the system, and what must evolution discover on its own?
+    validations:
+      required: true

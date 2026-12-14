@@ -1,0 +1,24 @@
+name: Attack a gate
+description: You found a leak in an audit battery, premise check, or causal gate.
+title: "[gate] "
+labels: ["gate-attack"]
+body:
+  - type: input
+    id: gate
+    attributes:
+      label: Which gate or check?
+      description: Study and gate name, e.g. the scramble control in the eavesdropping filing.
+    validations:
+      required: true
+  - type: textarea
+    id: leak
+    attributes:
+      label: Where is the leak?
+      description: How could an effect pass this gate without the claimed mechanism doing the work? A concrete counterexample or a small executed demonstration is ideal.
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: What would close it? (optional)
+      description: A tighter control, an extra lesion arm, a sharper premise check.

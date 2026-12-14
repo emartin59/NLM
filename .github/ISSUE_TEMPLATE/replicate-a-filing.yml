@@ -1,0 +1,26 @@
+name: Replicate a filing
+description: You re-ran a result in results/ — tell us what you found, especially if it doesn't replicate.
+title: "[replication] "
+labels: ["replication"]
+body:
+  - type: input
+    id: filing
+    attributes:
+      label: Which filing?
+      description: Path under results/, e.g. results/evolved-plasticity/pt214b_filing.md
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: What did you run?
+      description: Configuration, seed streams, code version/commit, and environment (CPU/GPU, library versions).
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What did you get?
+      description: Your numbers next to the filed numbers. A mismatch is a real contribution — include enough detail to tell a code difference from a result difference.
+    validations:
+      required: true
